@@ -1,5 +1,6 @@
 Olist E-commerce Data Analysis — SQL
 
+![Dashboard](dashboard.png)
 Project Overview
 
 This project analyzes the Olist e-commerce dataset using MySQL and SQL.
